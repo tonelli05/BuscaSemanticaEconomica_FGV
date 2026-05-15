@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints
+
+# Ambientes Virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Dados grandes 
+dados/embeddings.npy
